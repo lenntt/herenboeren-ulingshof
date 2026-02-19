@@ -20,8 +20,8 @@ In de toekomst willen we het voedselbos zo voor alle leden benaderbaar maken, do
 - Onze workspace heet: 'herenboeren-ulingshof'
     - met het project 'voedselbos' en 'tuinderij'
 
-## Gebruik app
 
+## Gebruik app
 
 ### Installatie
 - Download de Mergin Maps app in de app store
@@ -33,7 +33,7 @@ In de toekomst willen we het voedselbos zo voor alle leden benaderbaar maken, do
 
 ![img: projects](./img/projects.png)
 
-### Gebruik
+### Verder gebruik
 
 - In de app kun je de kaart bekijken, en inzoomen op specifieke gebieden, en verschillende lagen aan en uit zetten.
 
@@ -45,4 +45,6 @@ In de toekomst willen we het voedselbos zo voor alle leden benaderbaar maken, do
 
 ## Problemen
 
-Bij vragen, zoek contact of [open een issue](https://github.com/lenntt/herenboeren-ulingshof/issues).
+Bij vragen of problemen:
+- raadpleeg de [Mergin Maps documentatie](https://merginmaps.com/docs/)
+- zoek contact of [open een issue](https://github.com/lenntt/herenboeren-ulingshof/issues).
